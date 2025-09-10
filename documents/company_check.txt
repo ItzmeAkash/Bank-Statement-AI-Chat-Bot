@@ -1,0 +1,318 @@
+{
+    "detail":
+    {
+        "caseDetail":
+        {
+            "details":
+            {
+                "isCaseAMLPositive": false,
+                "allUbosIdentified": "Yes",
+                "company":
+                {
+                    "id": 2,
+                    "caseCompanyId": 2,
+                    "countryCodeISO31662": "HK",
+                    "dataSource": "IRD",
+                    "entityName": "ADVANCE INERNATIONAL LIMITED",
+                    "type": "Corporation",
+                    "description": "Case Generated from API",
+                    "userId": "189522db-bb2d-4ffe-9ef3-3c19fe6f749a",
+                    "caseCommonId": 1,
+                    "creatorId": "189522db-bb2d-4ffe-9ef3-3c19fe6f749a",
+                    "properties":
+                    {
+                        "Company Type": "Corporation",
+                        "Registration Number": "14384800",
+                        "Company Status": "Active",
+                        "Business Nature": "BEVERAGE IMPORTATION AND",
+                        "Creation Date": "10/06/2015",
+                        "Business/Branch Name in English": "[無/Nil]",
+                        "Business/Branch Name in Chinese": "[無/Nil]",
+                        "Registration Date": "10/06/2015"
+                    },
+                    "createdDatetime": "2025-08-11T07:50:22.743"
+                },
+                "caseAmlSummary":
+                {
+                    "worldCheckSummary": null,
+                    "lexisNexisCheckSummary": null
+                },
+                "caseCloseDate": null,
+                "caseReviewDate": null,
+                "singpass": null,
+                "stepDataSource":
+                [
+                    {
+                        "stepName": "Company Identity",
+                        "dataSorces":
+                        [
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Business/Branch Name in Chinese",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:10.323"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Business/Branch Name in English",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:09.613"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Company Status",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:08.870"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Creation Date",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:08.153"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Business Nature",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:07.437"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Address",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:05.573"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Registration number",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:05.020"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Company Type",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:04.273"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Company Name",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:53:03.433"
+                            }
+                        ]
+                    },
+                    {
+                        "stepName": "Company Identity Documents",
+                        "dataSorces":
+                        [
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Duplicate of a valid business/branch registration certificate (Electronic record)",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:52:57.547"
+                            },
+                            {
+                                "source": "Inland Revenue Department",
+                                "sourceDomain": "https://www.ird.gov.hk/",
+                                "title": "Electronic extract of information on the Business Register Document",
+                                "detail": "",
+                                "collectionDateTimestamp": "2025-08-11T07:52:55.880"
+                            }
+                        ]
+                    }
+                ],
+                "common":
+                {
+                    "caseCommonId": 1,
+                    "caseCustomerId": 1,
+                    "caseDecision": null,
+                    "customerId": 365,
+                    "customerName": "ECTrade Limited UAT",
+                    "type": 1,
+                    "typeString": "Company",
+                    "scoring": 0,
+                    "complete": 75,
+                    "edit": true,
+                    "status": "Open",
+                    "statusChangedDatetime": null,
+                    "statusChangedBy": null,
+                    "statusId": 3,
+                    "isVisible": true,
+                    "creatorId": "189522db-bb2d-4ffe-9ef3-3c19fe6f749a",
+                    "creatorUserName": "raymondwong@ecargo.com",
+                    "createdDatetime": "2025-08-11T07:50:22.633",
+                    "caseReadyDatetime": "2025-08-11T07:53:24.997",
+                    "updatedBySystem": "2025-08-11T07:53:27.447",
+                    "isAMLCase": false,
+                    "updatedByUser": "2025-08-11T07:50:27.570",
+                    "countryRisk": null,
+                    "assignedUserId": "189522db-bb2d-4ffe-9ef3-3c19fe6f749a",
+                    "assignedUserName": "raymondwong@ecargo.com",
+                    "link": "https://ectrade-uat.knowyourcustomer.com/reactapp/entity/1#Profile",
+                    "statusName": "Ready",
+                    "isDeactivated": false,
+                    "caseProcessingType": "",
+                    "isComplexStructure": false,
+                    "caseDrillDownLevel": 1,
+                    "hasMoreLayers": false,
+                    "isApproved": null,
+                    "source": null,
+                    "caseDescription": null,
+                    "workflowStatus": null,
+                    "creatorFirstName": null,
+                    "creatorLastName": null,
+                    "isRootCase": false,
+                    "journey": "All",
+                    "isVisibleInLiveCases": true,
+                    "isLiveMonitoring": false,
+                    "countryId": null,
+                    "countryName": null,
+                    "riskRating": null,
+                    "lastReviewDate": null,
+                    "scheduledReviewDate": null,
+                    "isAutomatedCase": null,
+                    "relationshipType": null
+                },
+                "caseAddress":
+                {
+                    "caseAddressId": 1,
+                    "caseCommonId": 1,
+                    "addressLine1": "13/F OPPS BLDG NO. 10 LEE CHAK HANG RD, HK",
+                    "addressLine2": "",
+                    "city": "",
+                    "stateProvince": "",
+                    "postcode": null,
+                    "country": "Hong Kong",
+                    "countryCodeISO31662": "HK",
+                    "countryId": 3,
+                    "rawAddress": "13/F OPPS BLDG NO. 10 LEE CHAK HANG RD, HK",
+                    "address": "13/F OPPS BLDG NO. 10 LEE CHAK HANG RD, Hong Kong",
+                    "userId": "",
+                    "creatorName": null,
+                    "createdDatetime": "2025-08-11T07:50:25.250",
+                    "deviceLng": null,
+                    "deviceLat": null,
+                    "geolocationVerified": "Not Verified"
+                },
+                "risks":
+                {
+                    "client": null,
+                    "channel": null,
+                    "product": null,
+                    "country": null,
+                    "total": null
+                }
+            }
+        }
+    },
+    "members":
+    {
+        "controllingEntitiesAndIndividualsTitle": "Controlling Entities and Individuals",
+        "controllingEntitiesAndIndividuals":
+        [],
+        "shareholdersAndBeneficialOwnersTitle": "Shareholders & Beneficial Owners",
+        "shareholdersAndBeneficialOwners":
+        [],
+        "ultimateBeneficialOwnersTitle": "Ultimate Beneficial Owners (UBO)",
+        "ultimateBeneficialOwners":
+        [],
+        "personsWithSignificantControl":
+        []
+    },
+    "org_chart":
+    {
+        "role": "Spose",
+        "validation": true,
+        "caseCommonId": 1,
+        "name": "ADVANCE INTERNATIONAL LIMITED",
+        "effectivePercentage": null,
+        "caseLinkId": 0,
+        "caseStepId": 0,
+        "isGeneralPartner": false,
+        "isUnresolvedAML": false,
+        "isUpdatedAML": false,
+        "jurisdictionId": 3,
+        "nationalityId": null,
+        "jointShareholderMembers": null,
+        "shareholders":
+        [],
+        "officers":
+        [],
+        "others":
+        []
+    },
+    "amlchecks":
+    {
+        "company":
+        {
+            "caseCommonId": 1,
+            "lastName": "ADVANCE INTERNATIONAL LIMITED"
+        },
+        "worldChecks":
+        [],
+        "lexisNexisChecks":
+        []
+    },
+    "properties":
+    [
+        {
+            "dataType": "Company Type",
+            "data": "Corporation",
+            "fieldValidator": null,
+            "triggerFieldChanged": true
+        },
+        {
+            "dataType": "Registration Number",
+            "data": "14384800",
+            "fieldValidator": null,
+            "triggerFieldChanged": true
+        },
+        {
+            "dataType": "Company Status",
+            "data": "Active",
+            "fieldValidator": null,
+            "triggerFieldChanged": true
+        },
+        {
+            "dataType": "Business Nature",
+            "data": "BEVERAGE IMPORTATION AND",
+            "fieldValidator": null,
+            "triggerFieldChanged": true
+        },
+        {
+            "dataType": "Creation Date",
+            "data": "10/06/2015",
+            "fieldValidator": null,
+            "triggerFieldChanged": true
+        },
+        {
+            "dataType": "Business/Branch Name in English",
+            "data": "[無/Nil]",
+            "fieldValidator": null,
+            "triggerFieldChanged": true
+        },
+        {
+            "dataType": "Business/Branch Name in Chinese",
+            "data": "[無/Nil]",
+            "fieldValidator": null,
+            "triggerFieldChanged": true
+        },
+        {
+            "dataType": "Registration Date",
+            "data": "10/06/2015",
+            "fieldValidator": null,
+            "triggerFieldChanged": true
+        }
+    ]
+}
